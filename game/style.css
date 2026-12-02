@@ -1,0 +1,26 @@
+/* LETTERFALL: page chrome around the canvas. The game itself draws everything. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #07081a; height: 100%; }
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.stage { width: min(1280px, 100vw); }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0d1026;
+}
+.fallback {
+  /* Kept in the DOM for screen readers, but off-screen so screenshots are
+     exactly the 1280x720 canvas. */
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  margin: 0;
+}
